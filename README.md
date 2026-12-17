@@ -14,11 +14,11 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
    Les figures à montrer ici s'enregistrent dans figures/ avec sauver_figure(fig, "nom") dans le notebook.
 -->
 
-# Titre de votre projet
+# Centrales électriques dans le monde : sources d’énergie et puissance installée par région
 
 **Équipe :** Prénom Nom, Prénom Nom · Statistiques exploratoires · *date*
 
-**Jeu de données :** *nom du jeu* ([fiche](catalogue/nom_du_jeu/FICHE.md))
+**Jeu de données :** Centrales électriques du monde ([fiche](catalogue/centrales/FICHE.md))
 
 ## Question
 
